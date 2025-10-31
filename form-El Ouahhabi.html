@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulaire - PR.A.El Ouahhabi</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f6fc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .form-container {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            width: 400px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 25px;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+            color: #34495e;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        textarea {
+            height: 100px;
+            resize: vertical;
+        }
+
+        .buttons {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 0 5px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            color: white;
+            font-weight: bold;
+        }
+
+        .send {
+            background-color: #3498db;
+        }
+
+        .cancel {
+            background-color: #e74c3c;
+        }
+
+        button:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="form-El-Ouahhabi.html">
+        <h2>Formulaire - PR.A.El Ouahhabi</h2>
+        <form action="#" method="post">
+            <label for="nom">Nom et Prénom :</label>
+            <input type="text" id="nom" name="nom" placeholder="Entrez votre nom complet" required>
+
+            <label for="email">Email :</label>
+            <input type="email" id="email" name="email" placeholder="exemple@mail.com" required>
+
+            <label for="filiere">Filière :</label>
+            <input type="text" id="filiere" name="filiere" placeholder="Entrez votre filière">
+
+            <label for="questionnaire">Questionnaire :</label>
+            <textarea id="questionnaire" name="questionnaire" placeholder="Écrivez votre message ici..."></textarea>
+
+            <div class="buttons">
+                <button type="submit" class="send">Envoyer</button>
+                <button type="reset" class="cancel">Annuler</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
